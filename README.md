@@ -62,7 +62,7 @@ Evaluates whether a dataset is ready for machine learning — automated checks f
 - Bias, class imbalance, and leakage detection
 - Streamlit dashboard for results visualization
 
-[Repository →](https://github.com/ialtaf14/RealityML)
+[Repository →](https://github.com/ialtaf14/NovaReality)
 
 ---
 
@@ -76,7 +76,7 @@ Content-based recommendation engine using cosine similarity on movie metadata. P
 - FastAPI REST backend with Python data processing
 - Deployed live
 
-[Repository →](https://github.com/ialtaf14/Novaflix) · [Live Demo →](https://novaflix-bice.vercel.app)
+[Repository →](https://github.com/ialtaf14/NovaFlix) · [Live Demo →](https://novaflix-team.vercel.app/)
 
 ---
 
@@ -85,7 +85,7 @@ Content-based recommendation engine using cosine similarity on movie metadata. P
 
 AI assistant built on Google Gemini API, focused on explaining Python data analysis, SQL, Pandas operations, and ML concepts. Multi-turn conversation with structured Python backend.
 
-[Repository →](https://github.com/ialtaf14/Nova-AI)
+[Repository →](https://github.com/ialtaf14/NovaAI)
 
 ---
 
